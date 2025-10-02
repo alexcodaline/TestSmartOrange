@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "InterTight";
+  src: url("./assets/fonts/InterTightRegular.woff2") format("woff2");
+  font-style: normal;
+}
+#root {
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+body {
+  font-family: "InterTight", sans-serif;
+}
